@@ -3,9 +3,6 @@ from langchain_core.prompts import PromptTemplate
 from langchain_openai import ChatOpenAI
 from langchain_google_genai import ChatGoogleGenerativeAI
 
-import os
-
-from openai import OpenAI
 load_dotenv()
 
 def main():
